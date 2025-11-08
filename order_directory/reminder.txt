@@ -1,0 +1,6 @@
+gcash payment
+
+if gcash selected 
+display qr code 
+and ask the user to give the reference last 5num
+if the admin/owner verified the status preparing it success if not the owner automatically cancelled or call the customer

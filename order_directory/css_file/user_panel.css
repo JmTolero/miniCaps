@@ -1,0 +1,87 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background-color: #73D1DF;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 75px;
+  background-color: #FEF5C0;
+  padding: 0 5%;
+}
+
+
+.navbar img {
+  height: 50px;
+  width: auto;
+}
+
+nav a button{
+  color: #FEF5C0;
+  border-radius: 10px;
+  padding:10px 14px;
+  border: none ;
+  background-color: #1a7280;
+}
+
+.sect{
+  margin-top: 7%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.usercard{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-direction: column;
+  width: 30%;
+  height: 400px;
+} 
+.usercard h1{
+  text-align: center;
+
+}
+.card-userpick{
+  margin-top: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pick{
+  margin: 10px;
+  border-radius: 20px;
+  background-color: #FEF5C0;
+  width: 120px;
+  height: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.pick a button{
+  border: none;
+  background-color: transparent;
+  font-weight: bold;
+  color: #1a7280;
+}
+.welcome{
+  color: #265C6B;
+  background-color: #FEF5C0;
+  text-align: center;
+  border-radius: 30px;
+  padding: 20px;
+}
+

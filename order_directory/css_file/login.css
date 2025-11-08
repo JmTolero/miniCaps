@@ -1,0 +1,52 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #73D1DF;
+}
+.logo{
+  width: 80%;
+}
+
+
+.navbar{
+  background-color: #FEF5C0;
+  width: 100%;
+  height: 80px;
+}
+.navbar img{
+  margin-left: 20px;
+}
+.hb{
+  margin-right: 20px;
+}
+.logForm {
+  width: 70%;
+  min-height: 50vh; /* Changed from height to min-height */
+  background-color: #FEF5C0;
+  border-radius: 20px;
+  padding: 20px; /* Added padding for better spacing */
+}
+.wel{
+  font-size: 2vw;
+}
+
+.descrip{
+  margin-top: 50px;
+  font-size: 40px;
+  font-weight: bold;
+}
+.descrip2{
+  margin-top: 60px;
+  font-size: 30px;
+  letter-spacing: 5px;
+}
+.con{
+  margin-top: 10%;
+}
+.noAcc{
+  text-decoration: none;
+  color:rgb(46, 101, 173)
+}

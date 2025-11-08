@@ -1,0 +1,70 @@
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 75px;
+  background-color: #FEF5C0;
+  padding: 0 5%;
+}
+
+
+.navbar img {
+  height: 50px;
+  width: auto;
+}
+
+.sundae{
+  margin-left: 5%;
+}
+
+.logo{
+  margin-right: 5%;
+}
+
+.flavor-container{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  
+}
+
+.flavor-box,.drum-box{
+  background-color: #73D1DF;
+  border: 1px solid black;
+  width: 200px;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: .5in;
+  border-radius: 10px;
+}
+.flavor-box p{
+  color: brown;
+  font-size: 1.3vw;
+  font-weight: bold;
+}
+
+.choco-pic{
+  padding-top: 20px;
+  width: 140px;
+  margin-bottom: 20px;
+}
+.hoi{
+  display: flex;
+  column-gap: 10px;
+}
+.line{
+  width: 100%;
+  height: 5px;
+  background-color: rgb(190, 192, 192);
+}
+
+.drum-box p{
+  color: brown;
+  font-size: 1vw;
+  font-weight: bold;
+}

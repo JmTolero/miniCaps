@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background-color: #73D1DF; /* Soft teal background */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 75px;
+  background-color: #FEF5C0; /* Light yellow */
+  padding: 0 5%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.head{
+  color: #044A5F;
+}
+.navbar img {
+  height: 50px;
+  width: auto;
+}
+
+/* Table Styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid #055C74; /* Consistent border color */
+}
+
+thead {
+  background-color: #FEF5C0; /* Light yellow header */
+  color: #055C74; /* Dark teal text for header */
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F1FBFF; /* Subtle alternating row color */
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #FEF5C0; /* White for odd rows */
+}
+
+td, th {
+  padding: 10px;
+  text-align: center;
+}
+
+/* Manage Section */
+.m {
+  width: 35%;
+  padding: 20px;
+  background-color: #FEF5C0; /* Matching yellow background */
+  margin-bottom: 8%;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.m h2 {
+  padding-left: 5%;
+  color: #055C74; /* Dark teal */
+  font-weight: bold;
+}
+.m h2{
+  padding-left: 5%;
+}
+.m-flavor{
+  width: 70px;
+}
+
+/* Buttons */
+.btn-success {
+  background-color: #055C74; /* Dark teal for Add button */
+  border-color: #055C74;
+}
+
+.btn-success:hover {
+  background-color: #044A5F; /* Darker teal on hover */
+  border-color: #044A5F;
+}
+
+.btn-primary {
+  background-color: #73D1DF; /* Soft blue for Edit button */
+  border-color: #73D1DF;
+}
+
+.btn-primary:hover {
+  background-color: #5AB4C0; /* Slightly darker blue on hover */
+  border-color: #5AB4C0;
+}
+
+.btn-danger {
+  background-color: #DC3545; /* Red for Delete button */
+  border-color: #DC3545;
+}
+
+.btn-danger:hover {
+  background-color: #BB2D3B; /* Darker red on hover */
+  border-color: #BB2D3B;
+}

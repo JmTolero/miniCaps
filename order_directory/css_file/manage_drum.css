@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background-color: #73d1df; /* Neutral light gray */
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 75px;
+  background-color: #FEF5C0; /* Light yellow */
+  padding: 0 5%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar img {
+  height: 50px;
+  width: auto;
+}
+
+/* Header Section */
+.header {
+  padding: 20px;
+  background-color: #FEF5C0; /* Light yellow */
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header h2 {
+  color: #055C74; /* Teal color */
+  font-weight: bold;
+  margin-left: 10px;
+}
+.m {
+  width: 35%;
+  padding: 20px;
+  background-color: #FEF5C0; /* Matching yellow background */
+  margin-bottom: 8%;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.m h2 {
+  padding-left: 5%;
+  color: #055C74; /* Dark teal */
+  font-weight: bold;
+}
+.m h2{
+  padding-left: 5%;
+}
+.m-drum{
+  width: 70px;
+}
+
+
+/* Table Styling */
+.table {
+  margin: 0 auto;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background-color: #FEF5C0; /* Light yellow */
+  color: #055C74; /* Teal text */
+  font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #F1FBFF; /* Subtle alternating row color */
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #FFFFFF; /* White for odd rows */
+}
+
+td, th {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #055C74; /* Consistent border color */
+}
+
+/* Buttons */
+.btn-success {
+  background-color: #055C74; /* Teal for Add button */
+  border-color: #055C74;
+}
+
+.btn-success:hover {
+  background-color: #044A5F; /* Slightly darker teal on hover */
+  border-color: #044A5F;
+}
+
+.btn-primary {
+  background-color: #73D1DF; /* Soft blue for Edit button */
+  border-color: #73D1DF;
+}
+
+.btn-primary:hover {
+  background-color: #5AB4C0; /* Darker blue on hover */
+  border-color: #5AB4C0;
+}
+
+.btn-danger {
+  background-color: #DC3545; /* Red for Delete button */
+  border-color: #DC3545;
+}
+
+.btn-danger:hover {
+  background-color: #BB2D3B; /* Darker red on hover */
+  border-color: #BB2D3B;
+}

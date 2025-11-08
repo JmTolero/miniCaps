@@ -1,0 +1,90 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background-color: #73D1DF;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 75px;
+  background-color: #FEF5C0;
+  padding: 0 5%;
+}
+
+
+.navbar img {
+  height: 50px;
+  width: auto;
+}
+
+/* Welcome Section */
+.welcome {
+  font-family: 'RocknRoll One', sans-serif;
+  height: 20vh;
+}
+
+.welcome-bg {
+  width: 400px;
+  height: 100px;
+  border: 2px solid #055C74;
+  border-radius: 20px;
+  background-color: #FEF5C0;
+  color: #055C74;
+  text-align: center;
+}
+table{
+  max-width: 100%;
+}
+table , table  .head{
+  background-color: #FEF5C0;
+  color: #055C74;
+}
+
+table, tr,th, td{
+  padding: 10px;
+  border: 1px solid black;
+}
+table, tr, th, td{
+  border: 1px solid black;
+}
+
+.m{
+  width: 35%;
+  padding: 20px;
+  background-color: #FEF5C0;
+  margin-bottom: 8%;
+  border-radius: 20px;
+}
+.m h2{
+  padding-left: 5%;
+}
+.m-customer{
+  width: 70px;
+}
+
+.total_cust{ 
+  background-color: #FEF5C0;
+  display: inline-block;
+  padding-top: 10px;
+  padding-bottom: 0px;
+  padding-left: 10px;
+  padding-right: 20px;
+  align-self: center;
+  margin-bottom: 30px;
+  border-radius: 20px;
+}
+
+.custNum{
+  font-weight: bold;
+  font-size: larger;
+}
